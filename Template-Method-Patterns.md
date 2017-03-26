@@ -6,3 +6,6 @@
 
 
 
+# Test your knowledge
+
+http://www.vincehuston.org/dp/patterns_quiz.html
